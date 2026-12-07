@@ -43,7 +43,7 @@ class CategoryPage extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'LillUziVert',
+                            'OmniVert',
                             style: TextStyle(
                               fontSize: 16,
                               fontWeight: FontWeight.w800,
