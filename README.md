@@ -1,17 +1,15 @@
-# pekabe_converter
+# OmniVert
 
-A new Flutter project.
+Aplikasi mobile yang memudahkan untuk mengonversi berbagai satuan dan nilai tukar mata uang dengan kurs terupdate secara instan di dalama satu tempat
 
-## Getting Started
+### Fitur Utama
+- **Konversi Multi-Satuan:** Mendukung konversi ukuran,suhu, panjang, berat dan kecepatan secara instan
+- **Kurs Mata Uang Real-Time:** Mengambil data nilai tukar terbaru melalui API eksternal [Frankfurter v2](https://frankfurter.dev/)
+- **Antarmuka Responsif:** Memungkinkan pengguna memilih kategori, input angka langsung dan melihat hasil secara instan dengan tampilan bersih dan mudah digunakan
 
-This project is a starting point for a Flutter application.
+### Link Prototytpe
+https://www.figma.com/design/D79lkXI4Je15lPG0uAfDy1/Prototype-OmniVert?node-id=0-1&p=f&t=oFhuFxkuzWiyLorH-0
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Team UI/UX
+- Muhammad Fajri Ramadhan
+- M. Rafly Ramadhani Putra Wijaya
